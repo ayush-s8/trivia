@@ -1,0 +1,10 @@
+If country has multiple capitals, other capital should not count as answer.
+make capitals array for each capital equal in one big array
+Country/Capital names bank show on bottom if needed
+CSV of all cities per country, trivia on that
+historical names of countries/cities
+land features stuff (mountains, rivers)
+involve maps somehow eventually
+flags quiz
+ability to select multiple categories
+add higher/lower esque modes

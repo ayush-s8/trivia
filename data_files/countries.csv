@@ -1,0 +1,198 @@
+Country, Capital, Has_Multiple_Capitals, Domain, Continent
+Afghanistan, Kabul, FALSE, af, Asia
+Albania, Tirana, FALSE, al, Europe
+Algeria, Algiers, FALSE, dz, Africa
+Andorra, Andorra la Vella, FALSE, ad, Europe
+Angola, Luanda, FALSE, ao, Africa
+Antigua and Barbuda, St. John's, FALSE, ag, North America
+Argentina, Buenos Aires, FALSE, ar, South America
+Armenia, Yerevan, FALSE, am, Asia
+Australia, Canberra, FALSE, au, Oceania
+Austria, Vienna, FALSE, at, Europe
+Azerbaijan, Baku, FALSE, az, Asia
+The Bahamas, Nassau, FALSE, bs, North America
+Bahrain, Manama, FALSE, bh, Asia
+Bangladesh, Dhaka, FALSE, bd, Asia
+Barbados, Bridgetown, FALSE, bb, North America
+Belarus, Minsk, FALSE, by, Europe
+Belgium, Brussels, FALSE, be, Europe
+Belize, Belmopan, FALSE, bz, North America
+Benin, Porto-Novo, TRUE, bj, Africa
+Bhutan, Thimphu, FALSE, bt, Asia
+Bolivia, La Paz|Sucre, TRUE, bo, South America
+Bosnia and Herzegovina, Sarajevo, FALSE, ba, Europe
+Botswana, Gaborone, FALSE, bw, Africa
+Brazil, Brasilia, FALSE, br, South America
+Brunei, Bandar Seri Begawan, FALSE, bn, Asia
+Bulgaria, Sofia, FALSE, bg, Europe
+Burkina Faso, Ouagadougou, FALSE, bf, Africa
+Burundi, Bujumbura, TRUE, bi, Africa
+Cabo Verde, Praia, FALSE, cv, Africa
+Cambodia, Phnom Penh, FALSE, kh, Asia
+Cameroon, Yaounde, FALSE, cm, Africa
+Canada, Ottawa, FALSE, ca, North America
+Central African Republic, Bangui, FALSE, cf, Africa
+Chad, N'Djamena, FALSE, tf, Africa
+Chile, Santiago, FALSE, cl, South America
+China, Beijing, FALSE, cn, Asia
+Colombia, Bogota, FALSE, co, South America
+Comoros, Moroni, FALSE, km, Africa
+Republic of the Congo, Brazzaville, FALSE, cg, Africa
+Costa Rica, San Jose, FALSE, cr, North America
+Cote d'Ivoire, Yamoussoukro, TRUE, ci, Africa
+Croatia, Zagreb, FALSE, hr, Europe
+Cuba, Havana, FALSE, cu, North America
+Cyprus, Nicosia, FALSE, cy, Asia
+Czechia, Prague, FALSE, cz, Europe
+Democratic Republic of the Congo, Kinshasa, FALSE, cd, Africa
+Denmark, Copenhagen, FALSE, dk, Europe
+Djibouti, Djibouti, FALSE, dj, Africa
+Dominica, Roseau, FALSE, dm, North America
+Dominican Republic, Santo Domingo, FALSE, do, North America
+Ecuador, Quito, FALSE, ec, South America
+Egypt, Cairo, FALSE, eg, Africa
+El Salvador, San Salvador, FALSE, sv, North America
+Equatorial Guinea, Ciudad de la Paz, FALSE, gq, Africa
+Eritrea, Asmara, FALSE, er, Africa
+Estonia, Tallinn, FALSE, ee, Europe
+Eswatini, Mbabane|Lobamba, TRUE, sz, Africa
+Ethiopia, Addis Ababa, FALSE, et, Africa
+Fiji, Suva, FALSE, fj, Oceania
+Finland, Helsinki, FALSE, fi, Europe
+France, Paris, FALSE, fr, Europe
+Gabon, Libreville, FALSE, ga, Africa
+The Gambia, Banjul, FALSE, gm, Africa
+Georgia, Tbilisi, FALSE, ge, Asia
+Germany, Berlin, FALSE, de, Europe
+Ghana, Accra, FALSE, gh, Africa
+Greece, Athens, FALSE, gr, Europe
+Grenada, St. George's, FALSE, gd, North America
+Guatemala, Guatemala City, FALSE, gt, North America
+Guinea, Conakry, FALSE, gn, Africa
+Guinea-Bissau, Bissau, FALSE, gw, Africa
+Guyana, Georgetown, FALSE, gy, South America
+Haiti, Port-au-Prince, FALSE, ht, North America
+Honduras, Tegucigalpa, FALSE, hn, North America
+Hungary, Budapest, FALSE, hu, Europe
+Iceland, Reykjavik, FALSE, is, Europe
+India, New Delhi, FALSE, in, Asia
+Indonesia, Jakarta, FALSE, id, Asia
+Iran, Tehran, FALSE, ir, Asia
+Iraq, Baghdad, FALSE, iq, Asia
+Ireland, Dublin, FALSE, ie, Europe
+Israel, Jerusalem, FALSE, il, Asia
+Italy, Rome, FALSE, it, Europe
+Jamaica, Kingston, FALSE, jm, North America
+Japan, Tokyo, FALSE, jp, Asia
+Jordan, Amman, FALSE, jo, Asia
+Kazakhstan, Astana, FALSE, kz, Asia
+Kenya, Nairobi, FALSE, ke, Africa
+Kiribati, Tarawa, FALSE, ki, Oceania
+Kosovo, Pristina, FALSE, xk, Europe
+Kuwait, Kuwait City, FALSE, kw, Asia
+Kyrgyzstan, Bishkek, FALSE, kg, Asia
+Laos, Vientiane, FALSE, la, Asia
+Latvia, Riga, FALSE, lv, Europe
+Lebanon, Beirut, FALSE, lb, Asia
+Lesotho, Maseru, FALSE, ls, Africa
+Liberia, Monrovia, FALSE, lr, Africa
+Libya, Tripoli, FALSE, ly, Africa
+Liechtenstein, Vaduz, FALSE, li, Europe
+Lithuania, Vilnius, FALSE, lt, Europe
+Luxembourg, Luxembourg, FALSE, lu, Europe
+Madagascar, Antananarivo, FALSE, mg, Africa
+Malawi, Lilongwe, FALSE, mw, Africa
+Malaysia, Kuala Lumpur|Putrajaya, TRUE, my, Asia
+Maldives, Male, FALSE, mv, Asia
+Mali, Bamako, FALSE, ml, Africa
+Malta, Valletta, FALSE, mt, Europe
+Marshall Islands, Majuro, FALSE, mh, Oceania
+Mauritania, Nouakchott, FALSE, mr, Africa
+Mauritius, Port Louis, FALSE, mu, Africa
+Mexico, Mexico City, FALSE, mx, North America
+Micronesia, Palikir, FALSE, fm, Oceania
+Moldova, Chisinau, FALSE, md, Europe
+Monaco, Monaco, FALSE, mc, Europe
+Mongolia, Ulaanbaatar, FALSE, mn, Asia
+Montenegro, Podgorica, FALSE, me, Europe
+Morocco, Rabat, FALSE, ma, Africa
+Mozambique, Maputo, FALSE, mz, Africa
+Myanmar, Naypyidaw, FALSE, mm, Asia
+Namibia, Windhoek, FALSE, na, Africa
+Nauru, Yaren, FALSE, nr, Oceania
+Nepal, Kathmandu, FALSE, np, Asia
+Netherlands, Amsterdam, TRUE, nl, Europe
+New Zealand, Wellington, FALSE, nz, Oceania
+Nicaragua, Managua, FALSE, ni, North America
+Niger, Niamey, FALSE, ne, Africa
+Nigeria, Abuja, FALSE, ng, Africa
+North Korea, Pyongyang, FALSE, kp, Asia
+North Macedonia, Skopje, FALSE, mk, Europe
+Norway, Oslo, FALSE, no, Europe
+Oman, Muscat, FALSE, om, Asia
+Pakistan, Islamabad, FALSE, pk, Asia
+Palau, Ngerulmud, FALSE, pw, Oceania
+Palestine, East Jerusalem|Ramallah, FALSE, ps, Asia
+Panama, Panama City, FALSE, pa, North America
+Papua New Guinea, Port Moresby, FALSE, pg, Oceania
+Paraguay, Asuncion, FALSE, py, South America
+Peru, Lima, FALSE, pe, South America
+Philippines, Manila, FALSE, ph, Asia
+Poland, Warsaw, FALSE, pl, Europe
+Portugal, Lisbon, FALSE, pt, Europe
+Qatar, Doha, FALSE, qa, Asia
+Romania, Bucharest, FALSE, ro, Europe
+Russia, Moscow, FALSE, ru, Europe
+Rwanda, Kigali, FALSE, rw, Africa
+St. Kitts and Nevis, Basseterre, FALSE, kn, North America
+St. Lucia, Castries, FALSE, lc, North America
+St. Vincent and the Grenadines, Kingstown, FALSE, vc, North America
+Samoa, Apia, FALSE, ws, Oceania
+San Marino, San Marino, FALSE, sm, Europe
+Sao Tome and Principe, Sao Tome, FALSE, st, Africa
+Saudi Arabia, Riyadh, FALSE, sa, Asia
+Senegal, Dakar, FALSE, sn, Africa
+Serbia, Belgrade, FALSE, rs, Europe
+Seychelles, Victoria, FALSE, sc, Africa
+Sierra Leone, Freetown, FALSE, sl, Africa
+Singapore, Singapore, FALSE, sg, Asia
+Slovakia, Bratislava, FALSE, sk, Europe
+Slovenia, Ljubljana, FALSE, si, Europe
+Solomon Islands, Honiara, FALSE, sb, Oceania
+Somalia, Mogadishu, FALSE, so, Africa
+South Africa, Pretoria|Bloemfontein|Cape Town, TRUE, za, Africa
+South Korea, Seoul, FALSE, kr, Asia
+South Sudan, Juba, FALSE, ss, Africa
+Spain, Madrid, FALSE, es, Europe
+Sri Lanka, Sri Jayawardenepura Kotte|Colombo, TRUE, lk, Asia
+Sudan, Khartoum, FALSE, sd, Africa
+Suriname, Paramaribo, FALSE, sr, South America
+Sweden, Stockholm, FALSE, se, Europe
+Switzerland, Bern, FALSE, ch, Europe
+Syria, Damascus, FALSE, sy, Asia
+Taiwan, Taipei, FALSE, tw, Asia
+Tajikistan, Dushanbe, FALSE, tj, Asia
+Tanzania, Dodoma, FALSE, tz, Africa
+Thailand, Bangkok, FALSE, th, Asia
+Timor-Leste, Dili, FALSE, tl, Asia
+Togo, Lome, FALSE, tg, Africa
+Tonga, Nuku'alofa, FALSE, to, Oceania
+Trinidad and Tobago, Port of Spain, FALSE, tt, North America
+Tunisia, Tunis, FALSE, tn, Africa
+Turkey, Ankara, FALSE, tr, Asia
+Turkmenistan, Ashgabat, FALSE, tm, Asia
+Tuvalu, Funafuti, FALSE, tv, Oceania
+Uganda, Kampala, FALSE, ug, Africa
+Ukraine, Kyiv|Kiev, FALSE, ua, Europe
+United Arab Emirates, Abu Dhabi, FALSE, ae, Asia
+United Kingdom, London, FALSE, uk, Europe
+United States of America, Washington D.C., FALSE, us, North America
+Uruguay, Montevideo, FALSE, uy, South America
+Uzbekistan, Tashkent, FALSE, uz, Asia
+Vanuatu, Port Vila, FALSE, vu, Oceania
+Vatican City, Vatican City, FALSE, va, Europe
+Venezuela, Caracas, FALSE, ve, South America
+Vietnam, Hanoi, FALSE, vn, Asia
+Yemen, Sana'a, FALSE, ye, Asia
+Zambia, Lusaka, FALSE, zm, Africa
+Zimbabwe, Harare, FALSE, zw, Africa
