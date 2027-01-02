@@ -1,6 +1,6 @@
-import {loadData} from "./load.js";
+import {loadData} from "../scripts/load.js";
 
-let countries = [], capitals = [], multiple_capitals = [], territories = [];
+let countries = [], country_capitals = [], territories = [];
 
 let categories = {}
 
@@ -20,9 +20,9 @@ async function data() {
     const data = await loadData();
     if (!data) return;
 
-    ({countries, capitals, multiple_capitals, territories} = data);
+    ({countries, country_capitals, territories} = data);
 
-    categories = {countries, capitals, territories};
+    categories = {countries, capitals: country_capitals, territories};
 }
 
 //choose unscramble category
@@ -101,7 +101,7 @@ function checkAnswer() {
 
         if (isCorrect) score++;
 
-        feedback.textContent = `${isCorrect ? `${word} was correct!` : `${normalize(guess)} was incorrect. The correct answer was ${word}.`}`;
+        feedback.textContent = `${isCorrect ? `${word} was correct!` : `${guess} was incorrect. The correct answer was ${word}.`}`;
         user_guess.value = "";
 
     }

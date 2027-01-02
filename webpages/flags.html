@@ -3,14 +3,33 @@
 
 <head>
     <meta charset = "UTF-8">
-    <meta name = "viewport, width = device-width, initial-scale = 1.0">
+    <meta name = "viewport" content = "width = device-width, initial-scale = 1.0">
     <title> Flags Quiz</title>
+    <link rel = "stylesheet" href = "style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.10.0/css/flag-icons.min.css">
+
 </head>
 
 <body>
+    <h1> Flags Quiz </h1>
+    <p>
+        <span id = "flag-icon"> </span>
+   </p>
+    <p>
+         What country is this? <br><br>
+
+        <input type = "text" id = "guess" placeholder = "Enter Country..." autocomplete = "off"> 
+        <button type = "button" id = "submit-button"> Submit</button>
+
+    </p>
+
+    <p>
+        <span id = "feedback">  </span> <br>
+        <span id = "score"> </span>
+    </p>
 
 
-    
+    <script type = "module" src = "../scripts/flags.js"></script>
 </body>
 
 

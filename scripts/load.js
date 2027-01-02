@@ -1,4 +1,5 @@
-let countries = [], capitals = [], multiple_capitals = [], territories = [];
+let countries = [], country_capitals = [], multiple_capitals = [], country_domain = [], country_continent = [], 
+territories = [], territory_capitals = [], territory_domain = [], territory_continent = [];
 
 export async function loadData() {
     
@@ -17,8 +18,8 @@ export async function loadData() {
         .filter(row => row.includes(",") && !row.startsWith("//") && row !== "");
 
     countries = country_rows.map(row => row.split(",")[0].trim().toUpperCase());
-    capitals = country_rows.flatMap(row => row.split(",")[1].trim().toUpperCase().split("|"));
-    multiple_capitals = country_rows.map(row => row.split(",")[2].trim().toUpperCase() === "TRUE");
+    country_capitals = country_rows.flatMap(row => row.split(",")[1].trim().toUpperCase().split("|"));
+    country_domain = country_rows.map(row => row.split(",")[3].trim().toLowerCase());
 
     let territory_text = await territory_data.text();
     let territory_rows = territory_text
@@ -28,10 +29,12 @@ export async function loadData() {
         .filter(row => row.includes(",") && !row.startsWith("//") && row !== "");
     
     territories = territory_rows.map(row => row.split(",")[0].trim().toUpperCase());
+    territory_capitals = territory_rows.map(row => row.split(",")[1].trim().toUpperCase());
+    territory_domain = territory_rows.map(row => row.split(",")[2].trim().toLowerCase());
    
-    if (status) status.textContent = `Loaded ${countries.length} countries, ${capitals.length} capitals, and ${territories.length} territories!`
+    if (status) status.textContent = `Loaded ${countries.length} countries, ${country_capitals.length} capitals, and ${territories.length} territories!`
 
-    return { countries, capitals, multiple_capitals, territories };
+    return { countries, country_capitals, country_domain, territories, territory_capitals, territory_domain};
     
 
 }

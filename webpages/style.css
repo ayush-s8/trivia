@@ -1,14 +1,18 @@
-body 
-
-{
+body {
     font-family: Arial, sans-serif;
     text-align: center;
     margin-top: 50px;
 }
 
-.nav-links {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: flex;
+#flag-icon {
+    font-size: 20rem;
+    border-radius: 5px;
+    margin: 20px 0;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    border: 2px solid #000000;
+
+}
+
+.fi-uk {
+    background-image: url("https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.10.0/flags/4x3/gb.svg");
 }
